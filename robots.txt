@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://softologist.com/sitemap.xml
